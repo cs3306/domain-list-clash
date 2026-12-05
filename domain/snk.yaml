@@ -1,0 +1,11 @@
+# Generated from v2fly/domain-list-community
+# Source: snk
+# Updated: 2026-12-05 10:23:37 UTC
+# Total domains: 4
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.snk-corp.co.jp
+- +.snk-corp.info
+- +.snkesports.com
+- +.snkplaymore.info

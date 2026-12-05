@@ -1,0 +1,9 @@
+# Generated from v2fly/domain-list-community
+# Source: oschina
+# Updated: 2026-12-05 10:23:37 UTC
+# Total rules: 4
+
+DOMAIN-SUFFIX,gitee.com
+DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
+DOMAIN-SUFFIX,oschina.net

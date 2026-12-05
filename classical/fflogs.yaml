@@ -1,0 +1,9 @@
+# Generated from v2fly/domain-list-community
+# Source: fflogs
+# Updated: 2026-12-05 10:23:34 UTC
+# Total rules: 3
+
+payload:
+- DOMAIN-SUFFIX,fflogs.com
+- DOMAIN-SUFFIX,rpglogs.com
+- DOMAIN-SUFFIX,rpglogs.cn

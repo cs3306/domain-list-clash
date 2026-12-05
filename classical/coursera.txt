@@ -1,0 +1,9 @@
+# Generated from v2fly/domain-list-community
+# Source: coursera
+# Updated: 2026-12-05 10:23:34 UTC
+# Total rules: 4
+
+DOMAIN-SUFFIX,coursera-for-business.org
+DOMAIN-SUFFIX,coursera.community
+DOMAIN-SUFFIX,coursera.help
+DOMAIN-SUFFIX,coursera.org

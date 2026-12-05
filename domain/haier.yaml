@@ -1,0 +1,14 @@
+# Generated from v2fly/domain-list-community
+# Source: haier
+# Updated: 2026-12-05 10:23:36 UTC
+# Total domains: 7
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.casarte.com
+- +.ehaier.com
+- +.haier.com
+- +.haier.net
+- +.haiercash.com
+- +.haiersmarthomes.com
+- +.leader.com.cn

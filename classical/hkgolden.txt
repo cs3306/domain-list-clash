@@ -1,0 +1,7 @@
+# Generated from v2fly/domain-list-community
+# Source: hkgolden
+# Updated: 2026-12-05 10:23:36 UTC
+# Total rules: 2
+
+DOMAIN-SUFFIX,hkgolden.com
+DOMAIN-SUFFIX,hkgolden.media

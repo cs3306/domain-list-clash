@@ -1,0 +1,13 @@
+# Generated from v2fly/domain-list-community
+# Source: hisense
+# Updated: 2026-12-05 10:23:36 UTC
+# Total rules: 8
+
+DOMAIN-SUFFIX,hisense-home.com
+DOMAIN-SUFFIX,hisense.com
+DOMAIN-SUFFIX,hisensehitachi.com
+DOMAIN-SUFFIX,hisensekf.com
+DOMAIN-SUFFIX,hismarttv.com
+DOMAIN-SUFFIX,juhaokan.org
+DOMAIN-SUFFIX,ronshen.com.cn
+DOMAIN-SUFFIX,vidda.tv

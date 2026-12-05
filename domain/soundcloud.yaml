@@ -1,0 +1,10 @@
+# Generated from v2fly/domain-list-community
+# Source: soundcloud
+# Updated: 2026-12-05 10:23:37 UTC
+# Total domains: 3
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.sndcdn.com
+- +.soundcloud.cloud
+- +.soundcloud.com

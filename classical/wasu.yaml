@@ -1,0 +1,12 @@
+# Generated from v2fly/domain-list-community
+# Source: wasu
+# Updated: 2026-12-05 10:23:37 UTC
+# Total rules: 6
+
+payload:
+- DOMAIN-SUFFIX,aichongzoo.cn
+- DOMAIN-SUFFIX,hzdtv.tv
+- DOMAIN-SUFFIX,hzman.net
+- DOMAIN-SUFFIX,wasu.cn
+- DOMAIN-SUFFIX,wasu.tv
+- DOMAIN-SUFFIX,wasumedia.cn

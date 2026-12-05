@@ -1,0 +1,10 @@
+# Generated from v2fly/domain-list-community
+# Source: b3log
+# Updated: 2026-12-05 10:23:30 UTC
+# Total rules: 4
+
+payload:
+- DOMAIN-SUFFIX,b3log.org
+- DOMAIN-SUFFIX,b3logfile.com
+- DOMAIN-SUFFIX,hacpai.com
+- DOMAIN-SUFFIX,ld246.com

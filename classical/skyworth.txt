@@ -1,0 +1,12 @@
+# Generated from v2fly/domain-list-community
+# Source: skyworth
+# Updated: 2026-12-05 10:23:37 UTC
+# Total rules: 7
+
+DOMAIN-SUFFIX,skyworth.com
+DOMAIN-SUFFIX,skyworthbox.com
+DOMAIN-SUFFIX,skyworthdigital.com
+DOMAIN-SUFFIX,skyworthiot.com
+DOMAIN-SUFFIX,xiaopaitech.com
+DOMAIN-SUFFIX,coocaa.com
+DOMAIN-SUFFIX,coocaatv.com

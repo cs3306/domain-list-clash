@@ -1,0 +1,11 @@
+# Generated from v2fly/domain-list-community
+# Source: economist
+# Updated: 2026-12-05 10:23:34 UTC
+# Total domains: 4
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.economist.com
+- +.economistgroup.com
+- +.economistgroupcareers.com
+- +.eiu.com

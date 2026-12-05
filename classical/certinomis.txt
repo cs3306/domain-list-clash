@@ -1,0 +1,7 @@
+# Generated from v2fly/domain-list-community
+# Source: certinomis
+# Updated: 2026-12-05 10:23:34 UTC
+# Total rules: 2
+
+DOMAIN-SUFFIX,certinomis.com
+DOMAIN-SUFFIX,certinomis.fr

@@ -1,0 +1,7 @@
+# Generated from v2fly/domain-list-community
+# Source: homedepot
+# Updated: 2026-12-05 10:23:36 UTC
+# Total rules: 2
+
+DOMAIN-SUFFIX,homedepot-static.com
+DOMAIN-SUFFIX,homedepot.com

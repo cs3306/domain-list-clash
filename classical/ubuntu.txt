@@ -1,0 +1,9 @@
+# Generated from v2fly/domain-list-community
+# Source: ubuntu
+# Updated: 2026-12-05 10:23:37 UTC
+# Total rules: 4
+
+DOMAIN-SUFFIX,ubuntu.com
+DOMAIN-SUFFIX,ubuntu.net
+DOMAIN-SUFFIX,ubuntuforums.org
+DOMAIN-SUFFIX,ubuntu-touch.io

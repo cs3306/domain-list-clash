@@ -1,0 +1,9 @@
+# Generated from v2fly/domain-list-community
+# Source: kaggle
+# Updated: 2026-12-05 10:23:36 UTC
+# Total rules: 4
+
+DOMAIN-SUFFIX,kaggle.com
+DOMAIN-SUFFIX,kaggle.io
+DOMAIN-SUFFIX,kaggle.net
+DOMAIN-SUFFIX,kaggleusercontent.com

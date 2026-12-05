@@ -1,0 +1,10 @@
+# Generated from v2fly/domain-list-community
+# Source: oan
+# Updated: 2026-12-05 10:23:37 UTC
+# Total rules: 5
+
+DOMAIN-SUFFIX,aweencore.com
+DOMAIN-SUFFIX,awetv.com
+DOMAIN-SUFFIX,herringnetwork.com
+DOMAIN-SUFFIX,oanencore.com
+DOMAIN-SUFFIX,oann.com

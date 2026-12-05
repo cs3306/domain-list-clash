@@ -1,0 +1,10 @@
+# Generated from v2fly/domain-list-community
+# Source: wjx
+# Updated: 2026-12-05 10:23:37 UTC
+# Total rules: 4
+
+payload:
+- DOMAIN-SUFFIX,sojump.com
+- DOMAIN-SUFFIX,wjx.cn
+- DOMAIN-SUFFIX,wjx.com
+- DOMAIN-SUFFIX,wjx.top

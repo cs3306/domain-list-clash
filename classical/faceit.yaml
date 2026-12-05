@@ -1,0 +1,9 @@
+# Generated from v2fly/domain-list-community
+# Source: faceit
+# Updated: 2026-12-05 10:23:34 UTC
+# Total rules: 3
+
+payload:
+- DOMAIN-SUFFIX,faceit-cdn.net
+- DOMAIN-SUFFIX,faceit.com
+- DOMAIN-SUFFIX,fce.gg

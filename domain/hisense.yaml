@@ -1,0 +1,15 @@
+# Generated from v2fly/domain-list-community
+# Source: hisense
+# Updated: 2026-12-05 10:23:36 UTC
+# Total domains: 8
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.hisense-home.com
+- +.hisense.com
+- +.hisensehitachi.com
+- +.hisensekf.com
+- +.hismarttv.com
+- +.juhaokan.org
+- +.ronshen.com.cn
+- +.vidda.tv

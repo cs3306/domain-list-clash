@@ -1,0 +1,10 @@
+# Generated from v2fly/domain-list-community
+# Source: tendcloud
+# Updated: 2026-12-05 10:23:37 UTC
+# Total rules: 5
+
+DOMAIN-SUFFIX,tendcloud.com
+DOMAIN-SUFFIX,talkingdata.com
+DOMAIN-SUFFIX,talkinggame.com
+DOMAIN-SUFFIX,cpatrk.net
+DOMAIN-SUFFIX,tdsdk.cpatrk.net

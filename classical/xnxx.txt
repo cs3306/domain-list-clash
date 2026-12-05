@@ -1,0 +1,10 @@
+# Generated from v2fly/domain-list-community
+# Source: xnxx
+# Updated: 2026-12-05 10:23:37 UTC
+# Total rules: 5
+
+DOMAIN-SUFFIX,xnxx-cdn.com
+DOMAIN-SUFFIX,xnxx.com
+DOMAIN-SUFFIX,xnxx.net
+DOMAIN-SUFFIX,xnxx.tv
+DOMAIN-SUFFIX,xnxx3.com

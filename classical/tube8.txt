@@ -1,0 +1,7 @@
+# Generated from v2fly/domain-list-community
+# Source: tube8
+# Updated: 2026-12-05 10:23:37 UTC
+# Total rules: 2
+
+DOMAIN-SUFFIX,tube8.com
+DOMAIN-SUFFIX,tube8.fr

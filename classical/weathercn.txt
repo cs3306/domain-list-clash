@@ -1,0 +1,10 @@
+# Generated from v2fly/domain-list-community
+# Source: weathercn
+# Updated: 2026-12-05 10:23:37 UTC
+# Total rules: 5
+
+DOMAIN-SUFFIX,hf-aw.cn
+DOMAIN-SUFFIX,hf-aw.com
+DOMAIN-SUFFIX,huafeng-accuweather.cn
+DOMAIN-SUFFIX,huafengaw.com
+DOMAIN-SUFFIX,weathercn.com

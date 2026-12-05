@@ -1,0 +1,7 @@
+# Generated from v2fly/domain-list-community
+# Source: nexusmods
+# Updated: 2026-12-05 10:23:36 UTC
+# Total rules: 2
+
+DOMAIN-SUFFIX,nexus-cdn.com
+DOMAIN-SUFFIX,nexusmods.com

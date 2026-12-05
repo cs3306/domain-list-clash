@@ -1,0 +1,10 @@
+# Generated from v2fly/domain-list-community
+# Source: duolingo
+# Updated: 2026-12-05 10:23:34 UTC
+# Total rules: 5
+
+DOMAIN-SUFFIX,duolingo.com
+DOMAIN-SUFFIX,duolingo.cn
+DOMAIN-SUFFIX,ads-api.duolingo.com
+DOMAIN-SUFFIX,analytics.vpc.duolingo.com
+DOMAIN-SUFFIX,metrics.duolingo.com

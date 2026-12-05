@@ -1,0 +1,12 @@
+# Generated from v2fly/domain-list-community
+# Source: clarivate
+# Updated: 2026-12-05 10:23:34 UTC
+# Total domains: 5
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.newisiknowledge.com
+- +.isiknowledge.com
+- +.clarivate.com
+- +.webofknowledge.com
+- +.webofscience.com

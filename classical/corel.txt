@@ -1,0 +1,10 @@
+# Generated from v2fly/domain-list-community
+# Source: corel
+# Updated: 2026-12-05 10:23:34 UTC
+# Total rules: 5
+
+DOMAIN-SUFFIX,corel.com
+DOMAIN-SUFFIX,corel.net
+DOMAIN-SUFFIX,coreldraw.app
+DOMAIN-SUFFIX,coreldraw.com
+DOMAIN-SUFFIX,corelstore.com

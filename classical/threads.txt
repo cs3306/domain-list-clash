@@ -1,0 +1,7 @@
+# Generated from v2fly/domain-list-community
+# Source: threads
+# Updated: 2026-12-05 10:23:37 UTC
+# Total rules: 2
+
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net

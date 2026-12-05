@@ -1,0 +1,9 @@
+# Generated from v2fly/domain-list-community
+# Source: category-forums-ir
+# Updated: 2026-12-05 10:23:33 UTC
+# Total domains: 2
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.quera.ir
+- +.quera.org

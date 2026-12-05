@@ -1,0 +1,12 @@
+# Generated from v2fly/domain-list-community
+# Source: borneoschematics
+# Updated: 2026-12-05 10:23:31 UTC
+# Total domains: 5
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.borneo.world
+- +.borneoasia.com
+- +.borneoschematic.com
+- +.bosharso.net
+- +.hostborneo.org
