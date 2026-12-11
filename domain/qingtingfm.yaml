@@ -1,0 +1,16 @@
+# Generated from v2fly/domain-list-community
+# Source: qingtingfm
+# Updated: 2026-12-11 17:51:09 UTC
+# Total domains: 9
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.qingting.fm
+- +.qingtingfm.com
+- +.qtfm.cn
+- +.ad-cdn.qingting.fm
+- +.ad-cdn.qtfm.cn
+- +.ad.qingting.fm
+- +.ad.qtfm.cn
+- +.adlaunch.qingting.fm
+- +.adlaunch.qtfm.cn

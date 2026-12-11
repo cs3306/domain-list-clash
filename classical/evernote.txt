@@ -1,0 +1,6 @@
+# Generated from v2fly/domain-list-community
+# Source: evernote
+# Updated: 2026-12-11 17:51:07 UTC
+# Total rules: 1
+
+DOMAIN-SUFFIX,evernote.com

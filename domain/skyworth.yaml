@@ -1,0 +1,14 @@
+# Generated from v2fly/domain-list-community
+# Source: skyworth
+# Updated: 2026-12-11 17:51:09 UTC
+# Total domains: 7
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.skyworth.com
+- +.skyworthbox.com
+- +.skyworthdigital.com
+- +.skyworthiot.com
+- +.xiaopaitech.com
+- +.coocaa.com
+- +.coocaatv.com

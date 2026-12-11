@@ -1,0 +1,7 @@
+# Generated from v2fly/domain-list-community
+# Source: deribit
+# Updated: 2026-12-11 17:51:07 UTC
+# Total rules: 2
+
+DOMAIN-SUFFIX,deribit.com
+DOMAIN,deribit.cdn.prismic.io

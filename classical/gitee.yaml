@@ -1,0 +1,9 @@
+# Generated from v2fly/domain-list-community
+# Source: gitee
+# Updated: 2026-12-11 17:51:09 UTC
+# Total rules: 3
+
+payload:
+- DOMAIN-SUFFIX,gitee.com
+- DOMAIN-SUFFIX,gitee.io
+- DOMAIN-SUFFIX,giteeusercontent.com

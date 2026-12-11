@@ -1,0 +1,7 @@
+# Generated from v2fly/domain-list-community
+# Source: dw
+# Updated: 2026-12-11 17:51:07 UTC
+# Total rules: 2
+
+DOMAIN-SUFFIX,dw.com
+DOMAIN,deutschewelle.h-cdn.com

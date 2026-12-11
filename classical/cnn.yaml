@@ -1,0 +1,15 @@
+# Generated from v2fly/domain-list-community
+# Source: cnn
+# Updated: 2026-12-11 17:51:07 UTC
+# Total rules: 9
+
+payload:
+- DOMAIN-SUFFIX,cnn.com
+- DOMAIN-SUFFIX,cnn.io
+- DOMAIN-SUFFIX,cnn.it
+- DOMAIN-SUFFIX,cnnarabic.com
+- DOMAIN-SUFFIX,cnnlabs.com
+- DOMAIN-SUFFIX,cnnmoney.ch
+- DOMAIN-SUFFIX,cnnmoney.com
+- DOMAIN-SUFFIX,cnnmoneystream.com
+- DOMAIN-SUFFIX,cnnpolitics.com

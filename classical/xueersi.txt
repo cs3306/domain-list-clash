@@ -1,0 +1,20 @@
+# Generated from v2fly/domain-list-community
+# Source: xueersi
+# Updated: 2026-12-11 17:51:09 UTC
+# Total rules: 15
+
+DOMAIN-SUFFIX,100tal.com
+DOMAIN-SUFFIX,aoshu.com
+DOMAIN-SUFFIX,eduu.com
+DOMAIN-SUFFIX,eduuu.com
+DOMAIN-SUFFIX,gaokao.com
+DOMAIN-SUFFIX,kmf.com
+DOMAIN-SUFFIX,speiyou.com
+DOMAIN-SUFFIX,tal.com
+DOMAIN-SUFFIX,xesimg.com
+DOMAIN-SUFFIX,xueersi.com
+DOMAIN-SUFFIX,youjiao.com
+DOMAIN-SUFFIX,zhongkao.com
+DOMAIN-SUFFIX,zuowen.com
+DOMAIN-SUFFIX,muchong.com
+DOMAIN-SUFFIX,xmcimg.com

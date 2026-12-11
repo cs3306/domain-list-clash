@@ -1,0 +1,29 @@
+# Generated from v2fly/domain-list-community
+# Source: chinatelecom
+# Updated: 2026-12-11 17:51:07 UTC
+# Total domains: 22
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.ctexcel.ca
+- +.ctexcel.com
+- +.ctexcel.com.hk
+- +.ctexcel.fr
+- +.ctexcel.us
+- +.189.cn
+- +.189cube.com
+- +.189smarthome.com
+- +.21cn.com
+- +.bestpay.cn
+- +.bestpay.com.cn
+- +.chinatelecom-h.com
+- +.chinatelecom.com.cn
+- +.chntel.com
+- +.dlife.cn
+- +.play.cn
+- +.teleai.com.cn
+- +.tv189.com
+- +.vnet.cn
+- +.chinatelecomglobal.com
+- +.chinatelecomhk.com
+- +.mnc011.mcc460.pub.3gppnetwork.org

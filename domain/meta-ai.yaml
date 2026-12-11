@@ -1,0 +1,15 @@
+# Generated from v2fly/domain-list-community
+# Source: meta-ai
+# Updated: 2026-12-11 17:51:09 UTC
+# Total domains: 8
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.ai.meta.com
+- +.aidemos.meta.com
+- +.llama.com
+- +.meta.ai
+- +.metaaiusercontent.com
+- +.metaaivm.com
+- +.muse.ai
+- +.vibes.ai

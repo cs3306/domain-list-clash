@@ -1,0 +1,7 @@
+# Generated from v2fly/domain-list-community
+# Source: cloudflare-ipfs
+# Updated: 2026-12-11 17:51:07 UTC
+# Total rules: 2
+
+DOMAIN-SUFFIX,cf-ipfs.com
+DOMAIN-SUFFIX,cloudflare-ipfs.com

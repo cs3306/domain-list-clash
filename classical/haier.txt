@@ -1,0 +1,12 @@
+# Generated from v2fly/domain-list-community
+# Source: haier
+# Updated: 2026-12-11 17:51:09 UTC
+# Total rules: 7
+
+DOMAIN-SUFFIX,casarte.com
+DOMAIN-SUFFIX,ehaier.com
+DOMAIN-SUFFIX,haier.com
+DOMAIN-SUFFIX,haier.net
+DOMAIN-SUFFIX,haiercash.com
+DOMAIN-SUFFIX,haiersmarthomes.com
+DOMAIN-SUFFIX,leader.com.cn

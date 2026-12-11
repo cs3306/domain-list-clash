@@ -1,0 +1,15 @@
+# Generated from v2fly/domain-list-community
+# Source: qingtingfm
+# Updated: 2026-12-11 17:51:09 UTC
+# Total rules: 9
+
+payload:
+- DOMAIN-SUFFIX,qingting.fm
+- DOMAIN-SUFFIX,qingtingfm.com
+- DOMAIN-SUFFIX,qtfm.cn
+- DOMAIN-SUFFIX,ad-cdn.qingting.fm
+- DOMAIN-SUFFIX,ad-cdn.qtfm.cn
+- DOMAIN-SUFFIX,ad.qingting.fm
+- DOMAIN-SUFFIX,ad.qtfm.cn
+- DOMAIN-SUFFIX,adlaunch.qingting.fm
+- DOMAIN-SUFFIX,adlaunch.qtfm.cn
