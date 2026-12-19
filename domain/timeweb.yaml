@@ -1,0 +1,17 @@
+# Generated from v2fly/domain-list-community
+# Source: timeweb
+# Updated: 2026-12-19 07:36:44 UTC
+# Total domains: 10
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.timeweb.cloud
+- +.timeweb.com
+- +.timeweb.org
+- +.timeweb.tech
+- +.timewebcloud.kz
+- +.tw1.ru
+- +.tw1.su
+- +.twc1.net
+- +.twcstorage.ru
+- +.webtm.ru
