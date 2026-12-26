@@ -1,0 +1,13 @@
+# Generated from v2fly/domain-list-community
+# Source: mrbeast
+# Updated: 2026-12-26 08:23:19 UTC
+# Total rules: 8
+
+DOMAIN-SUFFIX,beastgames.com
+DOMAIN-SUFFIX,beastphilanthropy.org
+DOMAIN-SUFFIX,feastables.com
+DOMAIN-SUFFIX,lunchly.com
+DOMAIN-SUFFIX,mrbeast.store
+DOMAIN-SUFFIX,mrbeastburger.com
+DOMAIN-SUFFIX,mrbeastjobs.com
+DOMAIN-SUFFIX,themostdangerousgames.com

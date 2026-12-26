@@ -1,0 +1,12 @@
+# Generated from v2fly/domain-list-community
+# Source: oschina
+# Updated: 2026-12-26 08:23:19 UTC
+# Total domains: 5
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.gitee.com
+- +.gitee.io
+- +.giteeusercontent.com
+- +.moark.com
+- +.oschina.net

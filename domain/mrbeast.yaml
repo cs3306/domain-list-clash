@@ -1,0 +1,15 @@
+# Generated from v2fly/domain-list-community
+# Source: mrbeast
+# Updated: 2026-12-26 08:23:19 UTC
+# Total domains: 8
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.beastgames.com
+- +.beastphilanthropy.org
+- +.feastables.com
+- +.lunchly.com
+- +.mrbeast.store
+- +.mrbeastburger.com
+- +.mrbeastjobs.com
+- +.themostdangerousgames.com

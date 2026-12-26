@@ -1,0 +1,9 @@
+# Generated from v2fly/domain-list-community
+# Source: goqsystem
+# Updated: 2026-12-26 08:23:19 UTC
+# Total domains: 2
+# Format: domain behavior (use with behavior: domain)
+
+payload:
+- +.goq.co.jp
+- +.goqsystem.com

@@ -1,0 +1,11 @@
+# Generated from v2fly/domain-list-community
+# Source: aliyun-drive
+# Updated: 2026-12-26 08:23:16 UTC
+# Total rules: 5
+
+payload:
+- DOMAIN-SUFFIX,alipan.com
+- DOMAIN-SUFFIX,aliyundrive.cloud
+- DOMAIN-SUFFIX,aliyundrive.com
+- DOMAIN-SUFFIX,aliyundrive.net
+- DOMAIN-SUFFIX,yunpan.aliyun.com
